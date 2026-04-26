@@ -17,7 +17,8 @@
 - Python  
 - HTML, CSS, JavaScript  
 - Git & GitHub  
-- Basics of Data Science  
+- Basics of Data Science
+- PowerBI  
 
 ---
 
